@@ -1,0 +1,17 @@
+<style>
+h1{
+    color: bisque;
+            background-color:blueviolet;
+            padding: 10px;
+        }
+        p{
+            background-color: burlywood;
+            color: burlywood;
+            padding: 10px;
+      
+      }
+      body{
+             background-image: url(image/bike1.png)
+
+      }
+      </style>

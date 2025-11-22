@@ -1,0 +1,18 @@
+*{
+    background-color:blueviolet;
+}
+/*element selecto */
+h1{
+    color: cadetblue;
+    font-size: : 36px;
+    text-align: center;
+}
+/* class selector */
+.box
+{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    font-size:4em;
+    text-align: center;
+}
